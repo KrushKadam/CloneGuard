@@ -34,7 +34,7 @@ The screen always shows both layer scores, the threshold, the matched phrases, a
 
 ## Measured results
 
-All numbers come from the Self-Test Harness calibration run (`data/selftest_runs.json`, run `run_20261107_183026_08f8`):
+The Self-Test Harness results come from calibration run `run_20261107_183026_08f8`. See the [published calibration results](docs/06_INNOVATION_REPORT.md) for the scorecard summary and threshold sweep:
 
 | Metric | Result |
 |---|---|
